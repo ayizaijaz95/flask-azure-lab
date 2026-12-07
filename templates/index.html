@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Bookstore</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; }
+    li { margin: 8px 0; }
+  </style>
+</head>
+<body>
+  <h1>Welcome to My Bookstore (v1)</h1>
+  <ul>
+    {% for b in books %}
+      <li><strong>{{ b.title }}</strong> by {{ b.author }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
